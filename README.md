@@ -1,33 +1,22 @@
-# Hi, I'm Muhammad Anas 👋
 
-### Full-Stack Web Developer — React · Next.js · Node.js · Python · SQL
+# miananasdev-droid
 
-I'm a self-taught web developer from Faisalabad, Pakistan, moving to Germany to start my **BSc in Foundations in Data Science at TU Chemnitz (April 2027)**.
+Web Developer | Building full-stack applications with React, Next.js, and Node.js.
 
-I build modern, responsive web apps with React and Next.js, and I combine web development with data — Python and SQL for analysis behind the interface.
+## 🎯 About Me
+Self-taught web developer creating production-ready applications. Currently seeking remote opportunities: full-time positions, part-time roles, or internships.
 
-## 🚀 Currently building
+## 🛠️ Tech Stack
+React • Next.js • Node.js • Python • SQL • SQLite • Tailwind CSS • TypeScript • Git • GitHub • Recharts • Turbopack • ESLint
 
-**Student Performance Dashboard** — Next.js + Tailwind CSS + Python + SQL
-A dashboard with charts showing student grades, attendance and subject performance.
+## 📌 Featured Project
+### [Student Performance Dashboard](https://github.com/miananasdev-droid/student-performance-dashboard)
+Next.js 16 dashboard with SQLite backend and Recharts visualizations. Demonstrates full-cycle development from database schema to interactive UI with charts, stats cards, and a REST API.
 
-## 🛠️ Tech stack
+## 📊 Stats
+[Your GitHub stats card - optional]
 
-- **Frontend:** HTML5, CSS3, JavaScript, React, Next.js, Tailwind CSS
-- **Backend & Data:** Node.js, Python, SQL
-- **Tools:** Git, GitHub, VS Code
-
-## 🎯 Goal
-
-Seeking a **Werkstudent / Internship (Praktikum)** in web development in Germany **from April 2027**.
-
-## 🌍 Languages
-
-- English — IELTS 6.5 (B2)
-- German — A1, currently learning
-
-## 📫 Connect with me
-
-- LinkedIn: [www.linkedin.com/in/muhammad-anas-370ab0455]
-
-📍 Faisalabad, Pakistan → Chemnitz, Germany (April 2027)
+## 📫 How to Reach Me
+- Email: mian.anas.dev@gmail.com
+- LinkedIn: linkedin.com/in/muhammad-anas-370ab0455
+- Open to: Remote work, Full-time, Part-time, Internship, Werkstudent
