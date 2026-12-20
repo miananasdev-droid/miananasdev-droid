@@ -1,12 +1,12 @@
 # Muhammad Anas
 
-**BS Cyber Security Student | Aspiring Data Scientist | AI and Machine Learning Learner**
+**Incoming Data Science Student at TU Chemnitz | Machine Learning and AI | Python, SQL, and Data Analytics**
 
-Building at the intersection of data, security, and intelligent systems.
+Building at the intersection of data, security, and intelligent systems. Relocating to Chemnitz, Germany for BS Foundations of Data Science.
 
 ## About Me
 
-I am a BS Cyber Security student at The University of Faisalabad, Pakistan, currently completing my third semester. I have applied for BS Foundations of Data Science at TU Chemnitz, Germany and I am now focused on building a strong data science portfolio.
+I am a BS Cyber Security student at The University of Faisalabad, Pakistan, currently completing my third semester. I have secured admission to BS Foundations of Data Science at TU Chemnitz, Germany, and I am preparing to relocate to Chemnitz. I am now focused on building a strong, job-ready data science portfolio.
 
 My background in full-stack web development helps me turn data work into usable products, dashboards, and APIs. I am currently training in machine learning, starting with classification models and Decision Tree Classifier.
 
