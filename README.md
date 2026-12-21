@@ -1,42 +1,46 @@
 # Muhammad Anas
 
-**Incoming Data Science Student at TU Chemnitz | Machine Learning and AI | Python, SQL, and Data Analytics**
+**Incoming BS Foundations of Data Science Student at TU Chemnitz, Germany | Machine Learning & AI | Python, SQL, Data Analytics**
 
-Building at the intersection of data, security, and intelligent systems. Relocating to Chemnitz, Germany for BS Foundations of Data Science.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-anas-370ab0455) · [Featured project](https://github.com/miananasdev-droid/student-performance-dashboard) · [Email](mailto:mian.anas.dev@gmail.com)
 
 ## About Me
 
-I am a BS Cyber Security student at The University of Faisalabad, Pakistan, currently completing my third semester. I have secured admission to BS Foundations of Data Science at TU Chemnitz, Germany, and I am preparing to relocate to Chemnitz. I am now focused on building a strong, job-ready data science portfolio.
+I am a BS Cyber Security student at The University of Faisalabad, Pakistan, currently completing my third semester. I have secured admission to BS Foundations of Data Science at TU Chemnitz, Germany, and I am preparing to relocate to Chemnitz.
 
-My background in full-stack web development helps me turn data work into usable products, dashboards, and APIs. I am currently training in machine learning, starting with classification models and Decision Tree Classifier.
+I am building a job-ready data science portfolio focused on machine learning, data analytics, and AI. My background in full-stack web development is a supporting strength: it helps me turn analysis into dashboards, APIs, and usable products.
 
-My goal is to study Foundations of Data Science in Germany while building practical experience through internships, working student roles, and data-focused projects.
+**Open to:** internships, working student roles, and data-focused opportunities in Germany and remotely.
+
+## Featured Project
+
+### [Student Performance Dashboard](https://github.com/miananasdev-droid/student-performance-dashboard)
+
+**Question:** How do grades and attendance vary across students and subjects, and which students may need support?
+
+A data analytics dashboard exploring student grades, attendance, and performance patterns with summary statistics, searchable records, and interactive charts. Built with Python, SQL/SQLite, Recharts, Next.js, and Tailwind CSS.
 
 ## Current Focus
 
-- Machine learning foundations
-- Decision Tree Classifier
-- Python for data science
-- SQL and data analysis
-- Exploratory data analysis
-- Statistics and probability
-- Data visualization
+- Machine learning foundations, starting with classification and Decision Tree Classifier
+- Python and SQL for data analysis
+- Exploratory data analysis, statistics, and data visualization
+- Model evaluation: confusion matrix, precision, recall, and F1 score
 
-## Data Science Roadmap
+## Skills
 
-- Python, NumPy, and pandas
-- SQL and data extraction
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Statistics and probability
-- Data visualization and dashboards
-- Machine learning: classification, regression, and clustering
-- Model evaluation, cross-validation, and hyperparameter tuning
-- Feature engineering
-- Deep learning and NLP
-- Time series forecasting
-- MLOps and model deployment
-- A/B testing and business storytelling with data
+**Working with:** Python · SQL · SQLite · Data visualization (Recharts) · Git · GitHub
+
+**Currently learning:** pandas · NumPy · scikit-learn · Jupyter · Matplotlib · Seaborn
+
+**Background strength:** React · Next.js · Node.js · TypeScript · Tailwind CSS
+
+**AI tools:** Claude · Gemini · Prompt engineering · AI-assisted development and analysis
 
 ## Certifications and Courses
 
@@ -48,35 +52,14 @@ My goal is to study Foundations of Data Science in Germany while building practi
 
 These courses strengthened my foundation in AI tools, prompt-driven workflows, data thinking, and the practical use of large language models in development and analysis.
 
-## Tech Stack
+<details>
+<summary><strong>Data science roadmap I am working through</strong></summary>
 
-**Data and ML:** Python • SQL • pandas • NumPy • scikit-learn • Jupyter
+Python, NumPy, and pandas · SQL and data extraction · Data cleaning and preprocessing · Exploratory data analysis · Statistics and probability · Data visualization and dashboards · Machine learning (classification, regression, clustering) · Model evaluation, cross-validation, and hyperparameter tuning · Feature engineering · Deep learning and NLP · Time series forecasting · MLOps and model deployment · A/B testing and business storytelling with data
 
-**Development:** React • Next.js • Node.js • TypeScript • Tailwind CSS • SQLite • Git • GitHub
-
-**Visualization:** Recharts • Matplotlib • Seaborn • Plotly
-
-**AI Tools:** Claude • Gemini • Prompt Engineering • AI-Assisted Development and Analysis
-
-## Featured Project
-
-### Student Performance Dashboard
-
-A full-stack dashboard for exploring student grades, attendance, and performance patterns with interactive charts, statistical summaries, and a REST API.
-
-Built with Next.js, Tailwind CSS, Python, SQL, SQLite, and Recharts.
-
-[View the project](https://github.com/miananasdev-droid/student-performance-dashboard)
-
-## What I Am Working On
-
-- Building machine learning projects with clean, documented notebooks
-- Practicing classification models, starting with Decision Tree Classifier
-- Learning how to evaluate models with confusion matrices, precision, recall, and F1 score
-- Turning data analysis into clear dashboards and decisions
+</details>
 
 ## How to Reach Me
 
 - Email: mian.anas.dev@gmail.com
 - LinkedIn: [linkedin.com/in/muhammad-anas-370ab0455](https://www.linkedin.com/in/muhammad-anas-370ab0455)
-- Open to: Internships, working student roles, remote work, and data science opportunities in Germany and remotely
