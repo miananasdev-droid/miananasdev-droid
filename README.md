@@ -7,7 +7,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-anas-370ab0455) · [Featured project](https://github.com/miananasdev-droid/student-performance-dashboard) · [Email](mailto:mian.anas.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/muhammad-anas-370ab0455) · [ML project](https://github.com/miananasdev-droid/decision-tree-student-performance) · [Dashboard project](https://github.com/miananasdev-droid/student-performance-dashboard) · [Email](mailto:mian.anas.dev@gmail.com)
 
 ## About Me
 
@@ -17,7 +17,13 @@ I am building a job-ready data science portfolio focused on machine learning, da
 
 **Open to:** internships, working student roles, and data-focused opportunities in Germany and remotely.
 
-## Featured Project
+## Featured Projects
+
+### [Decision Tree — Student Pass/Fail Prediction](https://github.com/miananasdev-droid/decision-tree-student-performance)
+
+**Question:** Can attendance, study hours, previous score and assignment marks predict pass/fail — and how deep should the tree be before it memorises instead of learning?
+
+A machine-learning project with a Decision Tree Classifier (scikit-learn) on a synthetic dataset of 400 students. Best model (`max_depth=3`): 76% test accuracy, F1 0.84, with study hours as the most important feature. Includes an overfitting study showing train accuracy rising while test accuracy falls as depth grows.
 
 ### [Student Performance Dashboard](https://github.com/miananasdev-droid/student-performance-dashboard)
 
