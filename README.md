@@ -7,7 +7,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-[Portfolio](https://muse.ai/s/muhammad-anas-portfolio-sxa6xkxaxe6jlqxc/ck8c_RFEnRljC3BrAYJs_1iYU5lbfENP_CMJ-lnoGTI) · [LinkedIn](https://www.linkedin.com/in/muhammad-anas-370ab0455) · [ML project](https://github.com/miananasdev-droid/decision-tree-student-performance) · [Dashboard project](https://github.com/miananasdev-droid/student-performance-dashboard) · [Email](mailto:mian.anas.dev@gmail.com)
+[Portfolio](https://miananasdev-droid.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/muhammad-anas-370ab0455) · [ML project](https://github.com/miananasdev-droid/decision-tree-student-performance) · [Dashboard project](https://github.com/miananasdev-droid/student-performance-dashboard) · [Email](mailto:mian.anas.dev@gmail.com)
 
 ## About Me
 
@@ -68,5 +68,5 @@ Python, NumPy, and pandas · SQL and data extraction · Data cleaning and prepro
 ## How to Reach Me
 
 - Email: mian.anas.dev@gmail.com
-- Portfolio: [Muhammad Anas — Data Science Portfolio](https://muse.ai/s/muhammad-anas-portfolio-sxa6xkxaxe6jlqxc/ck8c_RFEnRljC3BrAYJs_1iYU5lbfENP_CMJ-lnoGTI)
+- Portfolio: [Muhammad Anas — Data Science Portfolio](https://miananasdev-droid.github.io/portfolio/)
 - LinkedIn: [linkedin.com/in/muhammad-anas-370ab0455](https://www.linkedin.com/in/muhammad-anas-370ab0455)
